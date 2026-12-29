@@ -1,2 +1,7 @@
-# bea-shields.github.io
-Technical projects in metadata quality, data cleanup, and digital collections.
+# Bea Shields
+Librarian working in metadata, digital collections and data.
+
+## Projects
+- Larry Itliong Metadata Case Study (in progress)
+
+[Main portfolio](beashields.wordpress.com)
